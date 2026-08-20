@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quenete | Histoires & Enquêtes</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0d0d0d;
+      color: white;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #111, #252525);
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 45px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      color: #ccc;
+      font-size: 18px;
+    }
+
+    nav {
+      background: #000;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .hero {
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      color: #ccc;
+      margin-bottom: 25px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #ffcc00;
+      color: #000;
+      padding: 12px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .stories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    .card {
+      background: #1b1b1b;
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid #333;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #ffcc00;
+    }
+
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 25px;
+      color: #aaa;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>QUENETE</h1>
+    <p>Histoires, enquêtes et mystères qui vous tiennent en haleine.</p>
+  </header>
+
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#histoires">Histoires</a>
+    <a href="#apropos">À propos</a>
+  </nav>
+
+  <section id="accueil" class="hero">
+    <h2>Bienvenue sur Quenete</h2>
+    <p>
+      Découvrez des histoires épisodiques, des enquêtes mystérieuses
+      et des récits qui vous feront attendre le prochain épisode.
+    </p>
+
+    <a class="button" href="#histoires">Découvrir les histoires</a>
+  </section>
+
+  <section id="histoires">
+    <h2>Nos histoires</h2>
+
+    <div class="stories">
+
+      <div class="card">
+        <h3>Le Prix de la Dignité</h3>
+        <p>
+          Une histoire dramatique où chaque décision peut changer une vie.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Enquête mystérieuse</h3>
+        <p>
+          Des secrets, des indices et des révélations. Saurez-vous découvrir
+          la vérité avant la fin ?
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Prochainement...</h3>
+        <p>
+          De nouvelles histoires arrivent bientôt sur Quenete.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="apropos">
+    <h2>À propos de Quenete</h2>
+    <p>
+      Quenete est une plateforme dédiée aux histoires épisodiques,
+      aux enquêtes et aux récits captivants.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 Quenete — Tous droits réservés.</p>
+  </footer>
+
+</body>
+</html>
